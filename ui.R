@@ -684,13 +684,13 @@ dashboardPage(
         "Zhang W, Foltz S, Acharya C.R. (Chuck), ",
         em("Multiple Myeloma Research Foundation (MMRF)"),
         strong(", "),
-        " (2025). doi: ",
+        " (2026). doi: ",
         tags$a("[Link]", href = "", target = "_blank"),
         style = "font-size: 90%; color: #771544;"
       ),
 
       tags$p(
-        HTML("&copy; 2025 Multiple Myeloma Research Foundation"),
+        HTML("&copy; 2026 Multiple Myeloma Research Foundation"),
         style = "font-size: 85%; color: #555;"
       )
     )
