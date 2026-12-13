@@ -339,6 +339,7 @@ dashboardPage(
                               ),
 
                               checkboxInput("cox_use_cohort", "Include cohort indicator", TRUE),
+                              checkboxInput("cox_switch_reference", "Switch reference cohort", FALSE),
                               selectInput("cox_strata", "Stratify by",
                                           choices = c("None"), selected = "None")
                        ),

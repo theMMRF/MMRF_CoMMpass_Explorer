@@ -1599,7 +1599,11 @@ shinyServer(function(input, output, session) {
     if (!allow_cohort && isTRUE(input$cox_use_cohort)) {
       updateCheckboxInput(session, "cox_use_cohort", value = FALSE)
     }
+    if (!allow_cohort && isTRUE(input$cox_switch_reference)) {
+      updateCheckboxInput(session, "cox_switch_reference", value = FALSE)
+    }
     shinyjs::toggleState("cox_use_cohort", condition = allow_cohort)
+    shinyjs::toggleState("cox_switch_reference", condition = allow_cohort)
   })
 
   cox_state <- reactiveValues(fit = NULL, data = NULL, formula = NULL, ep_label = NULL)
@@ -1639,6 +1643,14 @@ shinyServer(function(input, output, session) {
     dat$df  <- dat$df[stats::complete.cases(dat$df[, needed, drop = FALSE]), , drop = FALSE]
 
     dat$df <- droplevels(dat$df)
+
+    # switch reference cohort levels
+    # useful if you want HR reported for other cohort instead
+    if (input$cox_switch_reference) {
+
+        dat$df$cohort <- factor(dat$df$cohort, levels = rev(levels(dat$df$cohort)))
+
+    }
 
     validate(need(nrow(dat$df) >= 10, "Not enough rows after filtering to fit a Cox model."))
     validate(need(length(dat$covars) > 0 || !is.null(strata_var),
