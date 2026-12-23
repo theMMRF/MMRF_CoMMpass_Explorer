@@ -681,11 +681,8 @@ dashboardPage(
 
       tags$p(
         strong("Reference: "),
-        "Zhang W, Foltz S, Acharya C.R. (Chuck), ",
-        em("Multiple Myeloma Research Foundation (MMRF)"),
-        strong(", "),
-        " (2026). doi: ",
-        tags$a("[Link]", href = "", target = "_blank"),
+        "Zhang W, Foltz S, et al. CoMMpass Explorer enables multiple myeloma patient cohort comparison using integrated clinical, genomic, and gene expression resources. bioRxiv 2026.12.17.774253",
+        tags$a("[link]", href = "https://doi.org/10.64898/2026.12.17.774253", target = "_blank"),
         style = "font-size: 90%; color: #771544;"
       ),
 
