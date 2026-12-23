@@ -3,13 +3,13 @@
 The Multiple Myeloma Research Foundation's CoMMpass study followed 1143 patients from 2011 to 2023 while measuring a variety of clinical and genomic variables (NCT01454297).
 MMRF CoMMpass Explorer is an R shiny app that allows users to define patient cohorts and interactively compare their clinical and genomic data.
 
-CoMMpass data is available for download only at [virtuallab.themmrf.org](https://virtuallab.themmrf.org){target="_blank"}.
-Learn more about multiple myeloma and the MMRF at [themmrf.org](https://themmrf.org){target="_blank"}.
+CoMMpass data is available for download only at [virtuallab.themmrf.org](https://virtuallab.themmrf.org).
+Learn more about multiple myeloma and the MMRF at [themmrf.org](https://themmrf.org).
 
 ## Getting started
 
-Users may apply for access at [themmrf.org/commpass-explorer](https://themmrf.org/commpass-explorer){target="_blank"}.
-Once you have an account, you may log in to the platform at [commpassexplorer.themmrf.org](https://commpassexplorer.themmrf.org){target="_blank"}.
+Users may apply for access at [themmrf.org/commpass-explorer](https://themmrf.org/commpass-explorer).
+Once you have an account, you may log in to the platform at [commpassexplorer.themmrf.org](https://commpassexplorer.themmrf.org).
 
 ![CoMMpass Explorer overview](CoMMpass_Explorer_overview.png)
 
@@ -23,5 +23,4 @@ If you need help or have a suggestion, please create an issue on this page or em
 
 If you use CoMMpass Explorer in your work, please cite:
 
-Zhang W, Foltz S, et al. CoMMpass Explorer enables multiple myeloma patient cohort comparison using integrated clinical, genomic, and gene expression resources. bioRxiv 2026.12.17.774253 [link](https://doi.org/10.64898/2026.12.17.774253){target="_blank"}
-
+Zhang W, Foltz S, et al. CoMMpass Explorer enables multiple myeloma patient cohort comparison using integrated clinical, genomic, and gene expression resources. bioRxiv 2026.12.17.774253 [link](https://doi.org/10.64898/2026.12.17.774253)
